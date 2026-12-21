@@ -1,0 +1,144 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------
+   TRIMIDA design tokens
+   Source: TRIMIDA Brand Identity Presentation (Edition 2026)
+   - Deep Navy  #1D3950  primary   (official, sampled from artwork)
+   - Slate Blue #5B7387  secondary (official, sampled from artwork)
+   - Supporting neutrals: Mist, Cloud, Paper, Ink, White
+   - Peak (#2B4A66) is the darker facet used inside the brand's
+     "peak field" pattern.
+   - Typeface: Poppins (Light / Regular / Medium / Bold)
+------------------------------------------------------------------- */
+@theme {
+  --color-navy: #1d3950;
+  --color-slateblue: #5b7387;
+  --color-mist: #afb9c1;
+  --color-cloud: #e3e6e9;
+  --color-paper: #f3f5f6;
+  --color-ink: #0f2233;
+  --color-peak: #2b4a66;
+
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius-card: 0.75rem;
+
+  --shadow-card: 0 2px 0 0 rgb(175 185 193 / 0.75), 0 14px 28px -16px rgb(15 34 51 / 0.38);
+  --shadow-lift: 0 3px 0 0 rgb(175 185 193 / 0.9), 0 22px 36px -18px rgb(15 34 51 / 0.45);
+
+  --tracking-label: 0.2em;
+
+  --ease-brand: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    color: var(--color-ink);
+    background: #fff;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--color-navy);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.12;
+  }
+
+  ::selection {
+    background: var(--color-navy);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-navy);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  [id] {
+    scroll-margin-top: 6.5rem;
+  }
+}
+
+@layer components {
+  /* small letter-spaced label, as used for section captions in the brand deck */
+  .label {
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+    color: var(--color-slateblue);
+  }
+
+  .container-brand {
+    width: 100%;
+    max-width: 75rem;
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .container-brand {
+      padding-inline: 2.5rem;
+    }
+  }
+
+  .section {
+    padding-block: 4.5rem;
+  }
+  @media (min-width: 1024px) {
+    .section {
+      padding-block: 7rem;
+    }
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* reveal on scroll */
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 0.7s var(--ease-brand),
+      transform 0.7s var(--ease-brand);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

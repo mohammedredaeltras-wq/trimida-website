@@ -47,8 +47,9 @@ export default function Hero() {
               skipTop={0.45}
               className="absolute inset-0 h-full w-full"
               preserve="xMidYMax slice"
+              style={{ maskImage: 'linear-gradient(to bottom, transparent 0%, transparent 40%, #000 68%)', WebkitMaskImage: 'linear-gradient(to bottom, transparent 0%, transparent 40%, #000 68%)' }}
             />
-            <PyramidTiers className="absolute left-1/2 top-[10%] w-[38%] -translate-x-1/2" />
+            <PyramidTiers className="absolute left-1/2 top-[8%] w-[38%] -translate-x-1/2" />
 
             <div className="absolute inset-x-4 bottom-4 sm:inset-x-6 sm:bottom-6 sm:right-auto sm:max-w-[19rem]">
               <div className="rounded-lg bg-white px-5 py-4 shadow-[0_18px_30px_-16px_rgb(15_34_51/0.7)]">

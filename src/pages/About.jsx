@@ -90,6 +90,10 @@ export default function About() {
       <section className="section bg-white">
         <div className="container-brand grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="space-y-6 lg:col-span-7">
+            <p className="flex items-center gap-3 text-slateblue">
+              <span className="text-base font-light tracking-wide">01</span>
+              <span className="label">{a.storyLabel}</span>
+            </p>
             {a.paragraphs.map((p, i) => (
               <Reveal key={i} delay={i * 80}>
                 <p className={i === 0 ? 'text-lg leading-relaxed text-ink sm:text-xl' : 'text-base leading-relaxed text-slateblue sm:text-lg'}>

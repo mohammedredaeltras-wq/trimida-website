@@ -23,8 +23,17 @@ export default function PageHero({ eyebrow, title, lead, art = 'peaks', compact 
             {art === 'field' && (
               <>
                 <div className="absolute inset-0 bg-navy" />
-                <PeakField cols={9} rows={7} seed={31} density={0.7} fade="top" className="absolute inset-0 h-full w-full" />
-                <PyramidTiers className="absolute left-1/2 top-[12%] w-[46%] -translate-x-1/2" />
+                <PeakField
+                  cols={9}
+                  rows={7}
+                  seed={31}
+                  density={0.7}
+                  fade="top"
+                  skipTop={0.4}
+                  className="absolute inset-0 h-full w-full"
+                  style={{ maskImage: 'linear-gradient(to bottom, transparent 0%, transparent 40%, #000 68%)', WebkitMaskImage: 'linear-gradient(to bottom, transparent 0%, transparent 40%, #000 68%)' }}
+                />
+                <PyramidTiers className="absolute left-1/2 top-[8%] w-[42%] -translate-x-1/2" />
               </>
             )}
           </div>

@@ -52,7 +52,7 @@ const en = {
 
   nav: [
     { to: '/', label: 'Home' },
-    { to: '/about', label: 'About' },
+    { to: '/about', label: 'About us' },
     { to: '/services', label: 'Services' },
     { to: '/contact', label: 'Contact' },
   ],
@@ -240,6 +240,7 @@ const en = {
       'Every engagement begins with an understanding of the client’s objectives. We then define a practical scope of work, coordinate the relevant steps and maintain clear communication throughout the process.',
     ],
     note: 'Where a matter requires regulated legal, tax, accounting or other professional advice, we work within the agreed scope and encourage engagement of appropriately qualified professionals.',
+    storyLabel: 'Who we are',
     pillars: ['Strength', 'Reliability', 'Professionalism'],
   },
 

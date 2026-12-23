@@ -229,6 +229,7 @@ const sl = {
       'Vsako sodelovanje začnemo s spoznavanjem ciljev in potreb stranke. Nato opredelimo obseg storitev, uskladimo potrebne korake in skrbimo za jasno komunikacijo skozi celoten proces.',
     ],
     note: 'Kadar posamezna zadeva zahteva regulirano pravno, davčno, računovodsko ali drugo strokovno svetovanje, sodelovanje poteka v okviru dogovorjenih pristojnosti in ob vključitvi ustrezno usposobljenih oziroma pooblaščenih strokovnjakov.',
+    storyLabel: 'Kdo smo',
     pillars: ['Moč', 'Zanesljivost', 'Profesionalnost'],
   },
 
